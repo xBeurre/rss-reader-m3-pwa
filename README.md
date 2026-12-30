@@ -2,7 +2,7 @@
 
 A fully functional Progressive Web App that turns any website into a well-formatted RSS feed. Designed with Material You 3 Expressive styling — bold typography, oversized form fields, and dynamic teal color theming.
 
-**[→ Open the app](https://indar-beurre.github.io/rss-reader-m3-pwa/)**
+**[→ Open the app](https://xbeurre.github.io/rss-reader-m3-pwa/)**
 
 ---
 
@@ -19,7 +19,7 @@ A fully functional Progressive Web App that turns any website into a well-format
 
 ## Install on your phone
 
-1. Open **https://indar-beurre.github.io/rss-reader-m3-pwa/** in Chrome on Android
+1. Open **https://xbeurre.github.io/rss-reader-m3-pwa/** in Chrome on Android
 2. Tap ⋮ → **"Install app"** (or accept the install banner)
 3. Done — it runs as a standalone app, no app store needed
 
