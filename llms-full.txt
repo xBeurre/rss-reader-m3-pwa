@@ -1,0 +1,30 @@
+# RSS Scraper — Material You 3 Expressive PWA (Complete Reference)
+
+Canonical URL: https://xbeurre.github.io/rss-reader-m3-pwa/
+Repository: https://github.com/xBeurre/rss-reader-m3-pwa
+Author: Alexandre Galke (xBeurre) — https://xbeurre.github.io/
+License: MIT
+
+> A fully functional, offline-first Progressive Web App that reads RSS feeds and scrapes websites into clean articles with Material You 3 Expressive styling, local IndexedDB storage, OPML import/export, and optional BYOK OpenAI summarization.
+
+---
+
+## Core Features
+
+- **Offline-First Architecture**: Service worker (`sw.js`) caches the app shell so the app works offline after first load.
+- **Local IndexedDB Storage**: All subscribed feeds and cached articles are stored locally in the browser.
+- **18 Curated Sources**: One-tap subscription to publications such as The Verge, Ars Technica, Hacker News, TechCrunch, BBC, Nature, and more.
+- **OPML Import & Export**: Move feed subscriptions freely to and from any standard RSS reader.
+- **Configurable Auto-Refresh**: Background refresh intervals configurable from 15 minutes to 24 hours.
+- **Optional BYOK AI Formatting**: Users can optionally add their own OpenAI API key in Settings to unlock "Summarize" and "Simplify" buttons powered by `gpt-4o-mini` (completely optional; not required to use the reader).
+- **Material You 3 Expressive UI**: Dynamic teal color seed (`#006B5E`), M3 surface/container tokens, M3 shape scale, oversized form inputs (24px+ padding, 18px font), and 44px+ hit targets.
+
+## Installation
+
+1. Open https://xbeurre.github.io/rss-reader-m3-pwa/ in Chrome on Android (or any PWA-capable browser).
+2. Tap the browser menu → "Install app" (or accept the install prompt).
+3. Launches standalone without an app store.
+
+## Technical Stack
+
+Single-file PWA (`index.html`) + Service Worker (`sw.js`) + Web App Manifest (`manifest.json`). Zero build step, zero npm dependencies, zero framework.

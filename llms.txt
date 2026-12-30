@@ -1,0 +1,24 @@
+# RSS Scraper — Material You 3 Expressive PWA
+
+Base URL: https://xbeurre.github.io/rss-reader-m3-pwa/
+
+> Installable, offline-first Material You 3 Expressive RSS reader Progressive Web App with IndexedDB storage, OPML import/export, 18 curated sources, and optional BYOK OpenAI article summarization.
+
+### Quick Facts
+- **Platform**: Web / Installable PWA (Chrome on Android, desktop browsers)
+- **Stack**: Single-file vanilla HTML/CSS/JavaScript (`index.html`), Service Worker (`sw.js`), Web App Manifest (`manifest.json`), IndexedDB — zero build step, zero framework
+- **Design**: Material You 3 Expressive with teal color seed `#006B5E` and oversized touch-friendly inputs
+- **License**: MIT
+- **Author**: Alexandre Galke ([xBeurre on GitHub](https://github.com/xBeurre), [Main Site](https://xbeurre.github.io/))
+
+## Machine-Readable Endpoints
+- [Full Reference (llms-full.txt)](https://xbeurre.github.io/rss-reader-m3-pwa/llms-full.txt): Complete documentation of features, installation, optional AI formatting, and local storage architecture.
+- [Page Markdown Mirror](https://xbeurre.github.io/rss-reader-m3-pwa/index.html.md): Clean Markdown description of the PWA.
+- [XML Sitemap](https://xbeurre.github.io/rss-reader-m3-pwa/sitemap.xml): Sitemap for this PWA site.
+- [Author Root llms.txt](https://xbeurre.github.io/llms.txt): Root discovery index for all projects by Alexandre Galke (xBeurre).
+
+## App & Source
+- [Live PWA](https://xbeurre.github.io/rss-reader-m3-pwa/): Launch or install directly in the browser.
+- [GitHub Repository](https://github.com/xBeurre/rss-reader-m3-pwa): Full source code (`index.html`, `sw.js`, `manifest.json`).
+- [README](https://xbeurre.github.io/rss-reader-m3-pwa/README.md): Feature overview and Android install guide.
+- [Web App Manifest](https://xbeurre.github.io/rss-reader-m3-pwa/manifest.json): PWA installation metadata.
